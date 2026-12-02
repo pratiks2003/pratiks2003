@@ -7,9 +7,9 @@ Salesforce engineer building autonomous AI agents on the Salesforce platform.
 
 | 🔥 Streak | 🚢 Latest shipped PR | 🏷️ Release | 📡 Live dashboard |
 |---|---|---|---|
-| **12 days** | [feat: add `isPalindrome` string utility](https://github.com/pratiks2003/agent-forge/pull/24) | `v1.1.0` | [Agent Command Center](https://orgfarm-bd59095f65-dev-ed.develop.my.site.com/agent) |
+| **13 days** | [feat: add `capitalize` string utility (sentence-case & title-case)](https://github.com/pratiks2003/agent-forge/pull/26) | `v1.1.0` | [Agent Command Center](https://orgfarm-bd59095f65-dev-ed.develop.my.site.com/agent) |
 
-<sub>Updated 2026-12-01 13:38 IST by a Salesforce Apex agent powered by the Einstein Models API. Every commit, PR, review and issue in this block is produced autonomously.</sub>
+<sub>Updated 2026-12-02 13:33 IST by a Salesforce Apex agent powered by the Einstein Models API. Every commit, PR, review and issue in this block is produced autonomously.</sub>
 <!-- AGENT:END -->
 
 ---
